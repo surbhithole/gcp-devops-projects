@@ -1,3 +1,4 @@
+# This line is addedd to test the ci/cd
 options:
   logging: CLOUD_LOGGING_ONLY  # Send logs to Google Cloud Logging
 
